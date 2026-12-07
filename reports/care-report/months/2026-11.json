@@ -35,7 +35,7 @@
       ]
     }
   ],
-  "improvementsNote": "October's fixes went live on 2 November, with no changes since. All four planned items move to December.",
+  "improvementsNote": "Package updates went live on 7 December. The other three planned items carry over.",
   "improvements": [
     {
       "area": "Security",
@@ -49,8 +49,8 @@
     },
     {
       "area": "Software updates",
-      "title": "Package alerts reviewed",
-      "body": "The 4 serious alerts affect Windows or test tools, not the live site."
+      "title": "Serious package alerts cleared",
+      "body": "Updated on 7 December. No critical or high alerts remain."
     },
     {
       "area": "Monitoring",
@@ -70,9 +70,9 @@
   },
   "attention": [],
   "nextMonth": [
-    "Update Next.js and clear the 4 serious package alerts",
     "Switch the Google Analytics enquiry tag to the new form event",
     "Strengthen the keyboard focus outline on light sections",
-    "Check the home page process images are in the right order"
+    "Check the home page process images are in the right order",
+    "Keep Next.js and other packages on their latest security releases"
   ]
 }
