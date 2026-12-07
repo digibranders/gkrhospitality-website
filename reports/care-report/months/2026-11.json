@@ -31,11 +31,11 @@
       "value": "0",
       "label": [
         "Site errors",
-        "in 7 days"
+        "in November"
       ]
     }
   ],
-  "improvementsNote": "A quiet month with no site changes. Three planned items move to December.",
+  "improvementsNote": "October's fixes went live on 2 November, with no changes since. All four planned items move to December.",
   "improvements": [
     {
       "area": "Security",
@@ -55,7 +55,7 @@
     {
       "area": "Monitoring",
       "title": "Error logs reviewed",
-      "body": "No site errors were recorded in the 7 days to 7 December."
+      "body": "No site errors were recorded in November or the first week of December."
     }
   ],
   "operations": {
