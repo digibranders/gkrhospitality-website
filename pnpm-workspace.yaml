@@ -16,3 +16,5 @@ minimumReleaseAgeExclude:
   - next@16.3.3
 overrides:
   zod: ^4.6.6
+  cross-spawn: ^7.1.2
+  ws: ^8.23.1

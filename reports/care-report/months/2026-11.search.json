@@ -1,0 +1,253 @@
+{
+  "source": "Google Search Console",
+  "property": "https://www.gkrhospitality.com/",
+  "period": "2026-11",
+  "fetchedAt": "2026-12-07T14:35:52.997Z",
+  "performance": {
+    "throughDate": "2026-11-30",
+    "totals": {
+      "clicks": 26,
+      "impressions": 171,
+      "position": 15
+    },
+    "previousTotals": {
+      "clicks": 35,
+      "impressions": 182,
+      "position": 12.8
+    },
+    "daily": [
+      {
+        "date": "2026-11-01",
+        "clicks": 0,
+        "impressions": 3
+      },
+      {
+        "date": "2026-11-02",
+        "clicks": 1,
+        "impressions": 11
+      },
+      {
+        "date": "2026-11-03",
+        "clicks": 0,
+        "impressions": 5
+      },
+      {
+        "date": "2026-11-04",
+        "clicks": 0,
+        "impressions": 3
+      },
+      {
+        "date": "2026-11-05",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "date": "2026-11-06",
+        "clicks": 2,
+        "impressions": 6
+      },
+      {
+        "date": "2026-11-07",
+        "clicks": 0,
+        "impressions": 3
+      },
+      {
+        "date": "2026-11-08",
+        "clicks": 1,
+        "impressions": 2
+      },
+      {
+        "date": "2026-11-09",
+        "clicks": 1,
+        "impressions": 5
+      },
+      {
+        "date": "2026-11-10",
+        "clicks": 0,
+        "impressions": 7
+      },
+      {
+        "date": "2026-11-11",
+        "clicks": 4,
+        "impressions": 11
+      },
+      {
+        "date": "2026-11-12",
+        "clicks": 1,
+        "impressions": 4
+      },
+      {
+        "date": "2026-11-13",
+        "clicks": 2,
+        "impressions": 8
+      },
+      {
+        "date": "2026-11-14",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "date": "2026-11-15",
+        "clicks": 0,
+        "impressions": 0
+      },
+      {
+        "date": "2026-11-16",
+        "clicks": 0,
+        "impressions": 11
+      },
+      {
+        "date": "2026-11-17",
+        "clicks": 3,
+        "impressions": 10
+      },
+      {
+        "date": "2026-11-18",
+        "clicks": 3,
+        "impressions": 9
+      },
+      {
+        "date": "2026-11-19",
+        "clicks": 0,
+        "impressions": 5
+      },
+      {
+        "date": "2026-11-20",
+        "clicks": 0,
+        "impressions": 2
+      },
+      {
+        "date": "2026-11-21",
+        "clicks": 1,
+        "impressions": 5
+      },
+      {
+        "date": "2026-11-22",
+        "clicks": 0,
+        "impressions": 5
+      },
+      {
+        "date": "2026-11-23",
+        "clicks": 4,
+        "impressions": 6
+      },
+      {
+        "date": "2026-11-24",
+        "clicks": 1,
+        "impressions": 5
+      },
+      {
+        "date": "2026-11-25",
+        "clicks": 1,
+        "impressions": 7
+      },
+      {
+        "date": "2026-11-26",
+        "clicks": 0,
+        "impressions": 4
+      },
+      {
+        "date": "2026-11-27",
+        "clicks": 0,
+        "impressions": 3
+      },
+      {
+        "date": "2026-11-28",
+        "clicks": 0,
+        "impressions": 7
+      },
+      {
+        "date": "2026-11-29",
+        "clicks": 0,
+        "impressions": 8
+      },
+      {
+        "date": "2026-11-30",
+        "clicks": 1,
+        "impressions": 14
+      }
+    ],
+    "queries": [
+      {
+        "query": "gkr hospitality",
+        "clicks": 9,
+        "impressions": 11,
+        "position": 1
+      },
+      {
+        "query": "garrett ronan",
+        "clicks": 2,
+        "impressions": 11,
+        "position": 7
+      },
+      {
+        "query": "gkr consulting",
+        "clicks": 1,
+        "impressions": 5,
+        "position": 6
+      },
+      {
+        "query": "ronan garrett",
+        "clicks": 1,
+        "impressions": 1,
+        "position": 7
+      },
+      {
+        "query": "hospitality consulting new york",
+        "clicks": 0,
+        "impressions": 9,
+        "position": 40.6
+      }
+    ],
+    "pages": [
+      {
+        "path": "/about",
+        "clicks": 16,
+        "impressions": 86,
+        "position": 4.1
+      },
+      {
+        "path": "/",
+        "clicks": 10,
+        "impressions": 76,
+        "position": 17
+      },
+      {
+        "path": "/work",
+        "clicks": 1,
+        "impressions": 27,
+        "position": 3.7
+      },
+      {
+        "path": "/contact",
+        "clicks": 0,
+        "impressions": 28,
+        "position": 22
+      },
+      {
+        "path": "/gallery",
+        "clicks": 0,
+        "impressions": 26,
+        "position": 9.1
+      }
+    ],
+    "devices": [
+      {
+        "device": "Desktop",
+        "clicks": 13,
+        "impressions": 98
+      },
+      {
+        "device": "Mobile",
+        "clicks": 13,
+        "impressions": 73
+      }
+    ]
+  },
+  "indexing": {
+    "checkedAt": "2026-12-07T14:35:52.997Z",
+    "pagesChecked": 10,
+    "pagesIndexed": 10,
+    "notIndexed": []
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "period": "2026-11",
+  "issued": "2026-12-07",
+  "nextReport": "2027-01-05",
+  "headline": "Your website is healthy; traffic dipped.",
+  "headlineEmphasis": "healthy",
+  "summary": "Visitors fell 25% and Google clicks 26% in November. Search visits held at 50, and all 10 pages stay indexed.",
+  "figures": [
+    {
+      "value": "10",
+      "label": [
+        "Pages loading",
+        "and indexed"
+      ]
+    },
+    {
+      "value": "50",
+      "label": [
+        "Visits from",
+        "search engines"
+      ]
+    },
+    {
+      "value": "6",
+      "label": [
+        "Security headers",
+        "in place"
+      ]
+    },
+    {
+      "value": "0",
+      "label": [
+        "Site errors",
+        "in November"
+      ]
+    }
+  ],
+  "improvementsNote": "October's fixes went live on 2 November, with no changes since. All four planned items move to December.",
+  "improvements": [
+    {
+      "area": "Security",
+      "title": "Security certificate renewed",
+      "body": "It renewed on 21 November and is now valid until 19 February 2027."
+    },
+    {
+      "area": "Website health",
+      "title": "All 10 pages loading and indexed",
+      "body": "Every page loads and appears in Google, with all 6 security headers."
+    },
+    {
+      "area": "Software updates",
+      "title": "Package alerts reviewed",
+      "body": "The 4 serious alerts affect Windows or test tools, not the live site."
+    },
+    {
+      "area": "Monitoring",
+      "title": "Error logs reviewed",
+      "body": "No site errors were recorded in November or the first week of December."
+    }
+  ],
+  "operations": {
+    "deployments": {
+      "succeeded": 1,
+      "total": 1
+    },
+    "runtimeErrors": {
+      "count": 0,
+      "days": 7
+    }
+  },
+  "attention": [],
+  "nextMonth": [
+    "Update Next.js and clear the 4 serious package alerts",
+    "Switch the Google Analytics enquiry tag to the new form event",
+    "Strengthen the keyboard focus outline on light sections",
+    "Check the home page process images are in the right order"
+  ]
+}
